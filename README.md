@@ -57,6 +57,20 @@ Voice 1 (female) cloned output
 ![Voice 2 graph](results/voice2_clone_graph.png)
 Voice 2 (male) cloned output
 
+## Experiment: clip length and noise cleaning
+
+Average cosine similarity (2 voices, 3 runs each):
+
+| Clip | Cleaning off | Cleaning on |
+|---|---|---|
+| 5 s | 0.607 | 0.473 |
+| 10 s | 0.642 | 0.482 |
+| 20 s | 0.654 | 0.476 |
+
+**Finding:** noise cleaning lowered similarity in every case. Longer clips gave a small improvement, mostly by 10 s.
+
+**Limitations:** only two speakers, and XTTS was used both to clone and to score.
+
 ## Demo
 
 
